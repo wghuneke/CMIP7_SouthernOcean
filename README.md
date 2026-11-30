@@ -32,6 +32,13 @@ Assess future change by comparing the end-of-century `2081-2100` with the histor
 
 **Where do I find a subset of the data on Australia's supercomputer gadi?**
 
+The full model output is on `/g/data/im55` (ACCESS-ESM1-6) and `/g/data/ib12` (replica other models).
+
+The subset of data is 
+- monthly for 2D data, annual for 3D data
+- spatial extend is 30-90°S
+- regridded onto common 1° grid
+
 CMIP6:
 - CMIP6 historical:`/g/data/lg87/wgh581/CMIP6_CMIP7_Subset/CMIP6/historical/`
 
@@ -45,14 +52,14 @@ Note there are either concentration-driven or emissions-driven runs. Some models
 
 **Observational products**:
 Temperature/Salinity:
-- OCEAN ICE Southern Ocean Climatology, poleward from 45S: `/g/data/lg87/wgh581/CMIP6_CMIP7_Subset/Observations`
+- OCEAN-ICE Southern Ocean Climatology, poleward from 45°S: `/g/data/lg87/wgh581/CMIP6_CMIP7_Subset/Observations`
 - WAO23: `/g/data/ik11/inputs/access-om3/woa23/monthly`
 
-Use both products where possible, otherwise use preferably the OCEAN ICE product.
+Use both products where possible, otherwise use preferably the OCEAN-ICE product.
 
 Mixed layer depth:
 -  DeBoyer Montegut (2023) `/g/data/av17/access-nri/OM3/MLD-DeBoyerMontegut2023/mld_dr003_ref10m_v2023.nc`
 
 **Models to include in analysis**:
 
-Coming soon. For now, just check the files available for each variable. 
+Check the respective `Model_list_CMIP*.txt` files [here]([url](https://github.com/wghuneke/CMIP7_SouthernOcean/tree/main/code/Extract_Data)). 
