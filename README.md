@@ -52,7 +52,8 @@ Note there are either concentration-driven or emissions-driven runs. Some models
 
 **Observational products**:
 Temperature/Salinity:
-- OCEAN-ICE Southern Ocean Climatology, poleward from 45°S: `/g/data/lg87/wgh581/CMIP6_CMIP7_Subset/Observations`
+- OCEAN-ICE Southern Ocean Climatology, poleward from 45°S: /g/data/av17/access-nri/OM3/zhou_2024/OI_Climatology.nc
+ There used to be a copy at `/g/data/lg87/wgh581/CMIP6_CMIP7_Subset/Observations` which is now removed to avoid duplication.
 - WAO23: `/g/data/ik11/inputs/access-om3/woa23/monthly`
 
 Use both products where possible, otherwise use preferably the OCEAN-ICE product.
