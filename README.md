@@ -51,10 +51,11 @@ Note there are either concentration-driven or emissions-driven runs. Some models
 - CMIP7 scen7-vl/esm-scen7-vl: `/g/data/lg87/wgh581/CMIP6_CMIP7_Subset/CMIP7/scen7-vl/`, `/g/data/lg87/wgh581/CMIP6_CMIP7_Subset/CMIP7/esm-scen7-vl/`
 
 **Observational products**:
+
 Temperature/Salinity:
-- OCEAN-ICE Southern Ocean Climatology, poleward from 45°S: `/g/data/av17/access-nri/OM3/zhou_2024/OI_Climatology.nc`
+- OCEAN-ICE Southern Ocean Climatology, poleward from 45°S, 1972-2023: `/g/data/av17/access-nri/OM3/zhou_2024/OI_Climatology.nc`
  There used to be a copy at `/g/data/lg87/wgh581/CMIP6_CMIP7_Subset/Observations` which is now removed to avoid duplication.
-- WAO23: `/g/data/ik11/inputs/access-om3/woa23/monthly`
+- WAO23, 1955-2022: `/g/data/ik11/inputs/access-om3/woa23/monthly`
 
 Use both products where possible, otherwise use preferably the OCEAN-ICE product.
 
