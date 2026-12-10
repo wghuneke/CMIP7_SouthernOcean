@@ -65,3 +65,17 @@ Mixed layer depth:
 **Models to include in analysis**:
 
 Check the respective `Model_list_CMIP*.txt` files [here]([url](https://github.com/wghuneke/CMIP7_SouthernOcean/tree/main/code/Extract_Data)). 
+
+**CMIP7 models and their "predecessors in CMIP6**
+
+Following [THIS]([url](https://hausfath.github.io/cmip7-analysis/)) example.
+
+|  CMIP7  | CMIP6 predecessor |
+| --- | --- |
+| UKESM1-3-LL | UKESM1-0-LL |
+| UKCM2a-0-HH | HadGEM3-GC31-MM |
+| CanESM6-0-MR | CanESM5 |
+| CanESM5-1 | CanESM5 |
+| ACCESS-ESM1-6 | ACCESS-ESM1-5 |
+| UKCM2-0-LL | HadGEM3-GC31-LL |
+
