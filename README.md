@@ -57,12 +57,14 @@ Note there are either concentration-driven or emissions-driven runs. Some models
 Temperature/Salinity:
 - OCEAN-ICE Southern Ocean Climatology, poleward from 45°S, 1972-2023: `/g/data/av17/access-nri/OM3/zhou_2024/OI_Climatology.nc`
  There used to be a copy at `/g/data/lg87/wgh581/CMIP6_CMIP7_Subset/Observations` which is now removed to avoid duplication.
-- WAO23, 1955-2022: `/g/data/ik11/inputs/access-om3/woa23/monthly`
+- WOA23, 1955-2022 0.25 grid: `/g/data/ik11/inputs/access-om3/woa23/monthly`
+- WOA23, 1955-2022 regridded: `/g/data/lg87/wgh581/CMIP6_CMIP7_Subset/Observations/woa23_decav_TS_r360x180_SH.nc`
 
 Use both products where possible, otherwise use preferably the OCEAN-ICE product.
 
 Mixed layer depth:
--  DeBoyer Montegut (2023) `/g/data/av17/access-nri/OM3/MLD-DeBoyerMontegut2023/mld_dr003_ref10m_v2023.nc`
+-  DeBoyer Montegut (2023) native grid:`/g/data/av17/access-nri/OM3/MLD-DeBoyerMontegut2023/mld_dr003_ref10m_v2023.nc`
+-  DeBoyer Montegut (2023) regridded: `/g/data/lg87/wgh581/CMIP6_CMIP7_Subset/Observations/mld_dr003_ref10m_v2023_r360x180_SH.nc`
 
 **Models to include in analysis**:
 
