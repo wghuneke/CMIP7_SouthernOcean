@@ -10,7 +10,7 @@ A collaborative project to create and discuss figures for an assessment of the S
 
 **Overview of planned analyses**:
 
-See the [draft figure plan]([url](https://github.com/wghuneke/CMIP7_SouthernOcean/issues/10)) issue for more details - tier 3 is a stretch goal currently not included.
+See the [draft figure plan](https://github.com/wghuneke/CMIP7_SouthernOcean/issues/10) issue for more details - tier 3 is a stretch goal currently not included.
 
 Tier 1: Temperature, Salinity
 - SST, SSS
@@ -70,7 +70,7 @@ Check the respective `Model_list_CMIP*.txt` files [here]([url](https://github.co
 
 **CMIP7 models and their "predecessors in CMIP6**
 
-Following [THIS]([url](https://hausfath.github.io/cmip7-analysis/)) example.
+Following [THIS](https://hausfath.github.io/cmip7-analysis) example.
 
 |  CMIP7  | CMIP6 predecessor |
 | --- | --- |
