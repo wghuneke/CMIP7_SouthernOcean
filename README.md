@@ -10,6 +10,8 @@ A collaborative project to create and discuss figures for an assessment of the S
 
 **Overview of planned analyses**:
 
+See the [draft figure plan]([url](https://github.com/wghuneke/CMIP7_SouthernOcean/issues/10)) issue for more details - tier 3 is a stretch goal currently not included.
+
 Tier 1: Temperature, Salinity
 - SST, SSS
 - MLD
